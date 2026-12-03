@@ -8,7 +8,7 @@ description: 免费注册雪松授权云，创建授权码，通过 AI 为现有
 给现有软件加上使用期限控制，从下面四步开始，无需自行部署授权服务。
 
 ::: tip 免费版可长期使用，也可正式商用
-免费版提供较少的使用额度，没有试用期限。额度够用即可持续使用，需要更多额度时再[升级套餐](https://cedar-v.com/pricing/)。
+免费版提供较少的使用额度，没有试用期限。额度够用即可持续使用，需要更多额度时再[升级套餐](https://cedar-v.com/products/cedar-license-cloud/index.html#pricing)。
 :::
 
 ## 1. 免费注册
